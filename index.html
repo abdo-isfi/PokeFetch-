@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PokeFetch+</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>PokeFetch+</h1>
+      </header>
+
+      <div class="search-area">
+        <input
+          type="text"
+          id="pokemon-input"
+          placeholder="Enter Pokémon name or ID"
+          value="494"
+        />
+        <button id="search-btn" class="btn primary">Search</button>
+        <button id="surprise-me-btn" class="btn secondary">Surprise me</button>
+        <button id="cancel-btn" class="btn danger">Cancel</button>
+      </div>
+
+      <div class="main-content">
+        <div class="pokemon-display card">
+          <p id="fetch-status" class="status-message">Fetched #494 Victini</p>
+          <div id="pokemon-details" class="pokemon-details">
+            <div class="pokemon-image-container">
+              <img
+                id="pokemon-sprite"
+                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/494.png"
+                alt="Victini"
+              />
+            </div>
+            <div class="pokemon-info">
+              <h2 id="pokemon-name">
+                Victini <span id="pokemon-id">#494</span>
+              </h2>
+              <div id="pokemon-types" class="types">
+                <span class="type psychic">psychic</span>
+                <span class="type fire">fire</span>
+              </div>
+              <p id="pokemon-flavor-text">
+                This Pokémon brings victory. It is said that Trainers with
+                Victini always win, regardless of the type of encounter.
+              </p>
+              <div class="stats">
+                <div class="stat-item">
+                  <span class="stat-label">HP</span>
+                  <span id="stat-hp" class="stat-value">100</span>
+                  <span class="stat-base">base</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-label">ATK</span>
+                  <span id="stat-atk" class="stat-value">100</span>
+                  <span class="stat-base">base</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-label">DEF</span>
+                  <span id="stat-def" class="stat-value">100</span>
+                  <span class="stat-base">base</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-label">SpA</span>
+                  <span id="stat-spa" class="stat-value">100</span>
+                  <span class="stat-base">base</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-label">SpD</span>
+                  <span id="stat-spd" class="stat-value">100</span>
+                  <span class="stat-base">base</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-label">SPE</span>
+                  <span id="stat-spe" class="stat-value">100</span>
+                  <span class="stat-base">base</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="sidebar">
+          <div class="last-searches card">
+            <h3>Last 10 searches</h3>
+            <ul id="last-searches-list">
+              <li>#494 victini</li>
+            </ul>
+          </div>
+          <div class="telemetry card">
+            <h3>Telemetry</h3>
+            <div class="telemetry-item">
+              <span>HTTP Status</span>
+              <span id="telemetry-status">—</span>
+            </div>
+            <div class="telemetry-item">
+              <span>Total Time (ms)</span>
+              <span id="telemetry-time">—</span>
+            </div>
+            <div class="telemetry-item">
+              <span>From Cache</span>
+              <span id="telemetry-cache">—</span>
+            </div>
+            <div class="telemetry-item">
+              <span>Retries</span>
+              <span id="telemetry-retries">0</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

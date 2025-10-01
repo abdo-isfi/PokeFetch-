@@ -1,0 +1,145 @@
+{
+    "pokemon": [
+      {
+        "id": 1,
+        "name": "bulbasaur",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1.png",
+        "types": ["grass", "poison"],
+        "stats": {
+          "hp": 45,
+          "attack": 49,
+          "defense": 49,
+          "special-attack": 65,
+          "special-defense": 65,
+          "speed": 45
+        }
+      },
+      {
+        "id": 2,
+        "name": "ivysaur",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/2.png",
+        "types": ["grass", "poison"],
+        "stats": {
+          "hp": 60,
+          "attack": 62,
+          "defense": 63,
+          "special-attack": 80,
+          "special-defense": 80,
+          "speed": 60
+        }
+      },
+      {
+        "id": 3,
+        "name": "venusaur",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/3.png",
+        "types": ["grass", "poison"],
+        "stats": {
+          "hp": 80,
+          "attack": 82,
+          "defense": 83,
+          "special-attack": 100,
+          "special-defense": 100,
+          "speed": 80
+        }
+      },
+      {
+        "id": 4,
+        "name": "charmander",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/4.png",
+        "types": ["fire"],
+        "stats": {
+          "hp": 39,
+          "attack": 52,
+          "defense": 43,
+          "special-attack": 60,
+          "special-defense": 50,
+          "speed": 65
+        }
+      },
+      {
+        "id": 5,
+        "name": "charmeleon",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/5.png",
+        "types": ["fire"],
+        "stats": {
+          "hp": 58,
+          "attack": 64,
+          "defense": 58,
+          "special-attack": 80,
+          "special-defense": 65,
+          "speed": 80
+        }
+      },
+      {
+        "id": 6,
+        "name": "charizard",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/6.png",
+        "types": ["fire", "flying"],
+        "stats": {
+          "hp": 78,
+          "attack": 84,
+          "defense": 78,
+          "special-attack": 109,
+          "special-defense": 85,
+          "speed": 100
+        }
+      },
+      {
+        "id": 7,
+        "name": "squirtle",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/7.png",
+        "types": ["water"],
+        "stats": {
+          "hp": 44,
+          "attack": 48,
+          "defense": 65,
+          "special-attack": 50,
+          "special-defense": 64,
+          "speed": 43
+        }
+      },
+      {
+        "id": 8,
+        "name": "wartortle",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/8.png",
+        "types": ["water"],
+        "stats": {
+          "hp": 59,
+          "attack": 63,
+          "defense": 80,
+          "special-attack": 65,
+          "special-defense": 80,
+          "speed": 58
+        }
+      },
+      {
+        "id": 9,
+        "name": "blastoise",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/9.png",
+        "types": ["water"],
+        "stats": {
+          "hp": 79,
+          "attack": 83,
+          "defense": 100,
+          "special-attack": 85,
+          "special-defense": 105,
+          "speed": 78
+        }
+      },
+      {
+        "id": 10,
+        "name": "caterpie",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10.png",
+        "types": ["bug"],
+        "stats": {
+          "hp": 45,
+          "attack": 30,
+          "defense": 35,
+          "special-attack": 20,
+          "special-defense": 20,
+          "speed": 45
+        }
+      }
+    ]
+  }
+  
